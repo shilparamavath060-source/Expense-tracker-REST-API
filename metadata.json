@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker API Guide",
+  "description": "An interactive project guide, code playground, and testing environment for building a Spring Boot Expense Tracker REST API with PostgreSQL and JUnit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
